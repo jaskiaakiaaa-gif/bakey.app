@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Login</title>
+
+  <style>
+
+    *{
+      margin:0;
+      padding:0;
+      box-sizing:border-box;
+      font-family:Arial, sans-serif;
+    }
+
+    body{
+      background:#222;
+      height:100vh;
+      display:flex;
+      justify-content:center;
+      align-items:center;
+    }
+
+    /* FRAME IPHONE 14/15 PRO */
+    .phone{
+      width:393px;
+      height:852px;
+      background:#fff;
+      padding:40px 30px;
+      overflow:hidden;
+      position:relative;
+    }
+
+    /* LOGO */
+    .logo{
+      text-align:center;
+      margin-top:70px;
+      margin-bottom:60px;
+    }
+
+    .heart{
+      font-size:70px;
+      color:#f7b6c8;
+    }
+
+    .brand{
+      margin-top:10px;
+      color:#f7b6c8;
+      font-size:22px;
+      font-weight:bold;
+    }
+
+    /* FORM */
+    .form-group{
+      margin-bottom:20px;
+    }
+
+    label{
+      display:block;
+      margin-bottom:8px;
+      font-size:14px;
+      color:#555;
+    }
+
+    input{
+      width:100%;
+      height:45px;
+      border:1px solid #ccc;
+      border-radius:20px;
+      padding:0 15px;
+      outline:none;
+    }
+
+    input:focus{
+      border-color:#f7b6c8;
+    }
+
+    /* FORGOT PASSWORD */
+    .forgot{
+      text-align:right;
+      margin-top:8px;
+    }
+
+    .forgot a{
+      text-decoration:none;
+      font-size:12px;
+      color:#f7b6c8;
+    }
+
+    /* LOGIN BUTTON */
+    .login-btn{
+      width:100%;
+      height:45px;
+      border:none;
+      border-radius:20px;
+      background:#f7b6c8;
+      color:white;
+      font-size:16px;
+      cursor:pointer;
+      margin-top:25px;
+      transition:0.3s;
+    }
+
+    .login-btn:hover{
+      opacity:0.8;
+    }
+
+    /* OR */
+    .or{
+      text-align:center;
+      margin:30px 0;
+      color:#999;
+      position:relative;
+    }
+
+    .or::before,
+    .or::after{
+      content:"";
+      width:110px;
+      height:1px;
+      background:#ccc;
+      position:absolute;
+      top:50%;
+    }
+
+    .or::before{
+      left:0;
+    }
+
+    .or::after{
+      right:0;
+    }
+
+    /* SIGN UP */
+    .signup{
+      text-align:center;
+      font-size:13px;
+      color:#666;
+    }
+
+    .signup a{
+      color:#f7b6c8;
+      text-decoration:none;
+      font-weight:bold;
+    }
+
+  </style>
+</head>
+
+<body>
+
+  <div class="phone">
+
+    <!-- LOGO -->
+    <div class="logo">
+      <div class="heart">❤</div>
+      <div class="brand">Velvet Crumbs</div>
+    </div>
+
+    <!-- EMAIL -->
+    <div class="form-group">
+      <label>Email/Username</label>
+
+      <input 
+        type="text" 
+        placeholder="Enter your email"
+      >
+    </div>
+
+    <!-- PASSWORD -->
+    <div class="form-group">
+      <label>Password</label>
+
+      <input 
+        type="password" 
+        placeholder="Enter your password"
+      >
+
+      <!-- FORGOT PASSWORD -->
+      <div class="forgot">
+        <a href="forgot.html">
+          Forgot password?
+        </a>
+      </div>
+
+    </div>
+
+    <!-- LOGIN BUTTON -->
+    <button 
+      class="login-btn"
+      onclick="window.location.href='home.html'"
+    >
+      Login
+    </button>
+
+    <!-- OR -->
+    <div class="or">Or</div>
+
+    <!-- SIGN UP -->
+    <div class="signup">
+      Don't have an account?
+      <a href="signup.html">
+        Sign Up
+      </a>
+    </div>
+
+  </div>
+
+</body>
+</html>

@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Forgot Password</title>
+
+  <style>
+
+    *{
+      margin:0;
+      padding:0;
+      box-sizing:border-box;
+      font-family:Arial, sans-serif;
+    }
+
+    body{
+      background:#222;
+      display:flex;
+      justify-content:center;
+      align-items:center;
+      height:100vh;
+    }
+
+    /* UKURAN IPHONE 14 & 15 PRO */
+
+    .phone{
+      width:393px;
+      height:852px;
+      background:white;
+      padding:40px 30px;
+      position:relative;
+      overflow:hidden;
+    }
+
+    /* TITLE */
+
+    .title{
+      margin-top:180px;
+    }
+
+    .title h2{
+      font-size:24px;
+      color:#333;
+      margin-bottom:10px;
+    }
+
+    .title p{
+      font-size:13px;
+      color:#777;
+      line-height:20px;
+    }
+
+    /* FORM */
+
+    .form{
+      margin-top:40px;
+    }
+
+    .form input{
+      width:100%;
+      height:45px;
+      border:1px solid #999;
+      border-radius:12px;
+      padding:0 15px;
+      outline:none;
+      margin-bottom:30px;
+    }
+
+    .form input:focus{
+      border:1px solid #f4b6c2;
+      box-shadow:0 0 5px #f4b6c2;
+    }
+
+    /* BUTTON */
+
+    .send-btn{
+      width:100%;
+      height:45px;
+      background:#f4b6c2;
+      border-radius:12px;
+      display:flex;
+      justify-content:center;
+      align-items:center;
+      color:white;
+      text-decoration:none;
+      font-size:16px;
+    }
+
+    .send-btn:hover{
+      opacity:0.8;
+    }
+
+  </style>
+
+</head>
+<body>
+
+  <div class="phone">
+
+    <!-- TITLE -->
+
+    <div class="title">
+
+      <h2>
+        Forgot Password?
+      </h2>
+
+      <p>
+        We will send a verification code
+        to your email
+      </p>
+
+    </div>
+
+    <!-- FORM -->
+
+    <div class="form">
+
+      <input 
+        type="email" 
+        placeholder="Enter your email"
+      >
+
+      <!-- BUTTON -->
+
+      <a href="verification.html" class="send-btn">
+        Send
+      </a>
+
+    </div>
+
+  </div>
+
+</body>
+</html>

@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Verification</title>
+
+  <style>
+
+    *{
+      margin:0;
+      padding:0;
+      box-sizing:border-box;
+      font-family:Arial, sans-serif;
+    }
+
+    body{
+      background:#222;
+      height:100vh;
+      display:flex;
+      justify-content:center;
+      align-items:center;
+    }
+
+    /* FRAME IPHONE */
+    .phone{
+   width:393px;
+   height:852px;
+   background:white;
+   padding:80px 30px 40px;
+}
+
+    /* BACK */
+    .back{
+      font-size:22px;
+      cursor:pointer;
+      color:#555;
+      margin-top:10px;
+    }
+
+    /* TITLE */
+    .title{
+      margin-top:25px;
+      font-size:24px;
+      font-weight:bold;
+      color:#333;
+    }
+
+    .subtitle{
+      margin-top:10px;
+      font-size:14px;
+      color:#777;
+      line-height:20px;
+    }
+
+    /* OTP */
+    .otp-container{
+      display:flex;
+      justify-content:space-between;
+      margin-top:50px;
+      gap:10px;
+    }
+
+    .otp-container input{
+      width:70px;
+      height:70px;
+      border:1px solid #ccc;
+      border-radius:18px;
+      text-align:center;
+      font-size:24px;
+      outline:none;
+    }
+
+    .otp-container input:focus{
+      border-color:#f7b6c8;
+    }
+
+    /* BUTTON */
+    .login-btn{
+      width:100%;
+      height:50px;
+      border:none;
+      border-radius:20px;
+      background:#f7b6c8;
+      color:white;
+      font-size:16px;
+      cursor:pointer;
+      margin-top:50px;
+    }
+
+    /* RESEND */
+    .resend{
+      text-align:center;
+      margin-top:20px;
+      font-size:14px;
+      color:#666;
+    }
+
+    .resend a{
+      text-decoration:none;
+      color:#f7b6c8;
+      font-weight:bold;
+    }
+
+  </style>
+</head>
+
+<body>
+
+  <div class="phone">
+
+    <!-- BACK -->
+    <div 
+      class="back"
+      onclick="window.location.href='forgot.html'"
+    >
+      ←
+    </div>
+
+    <!-- TITLE -->
+    <div class="title">
+      Verification
+    </div>
+
+    <!-- SUBTITLE -->
+    <div class="subtitle">
+      Enter verification code sent to your email
+    </div>
+
+    <!-- OTP -->
+    <div class="otp-container">
+
+      <input type="text" maxlength="1">
+      <input type="text" maxlength="1">
+      <input type="text" maxlength="1">
+      <input type="text" maxlength="1">
+
+    </div>
+
+    <!-- BUTTON -->
+    <button 
+      class="login-btn"
+      onclick="window.location.href='login.html'"
+    >
+      Login
+    </button>
+
+    <!-- RESEND -->
+    <div class="resend">
+      Didn't receive code?
+      <a href="#">
+        Resend
+      </a>
+    </div>
+
+  </div>
+
+</body>
+</html>

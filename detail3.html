@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Detail 3</title>
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"/>
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial,sans-serif;
+}
+
+body{
+background:#1e1e1e;
+height:100vh;
+display:flex;
+justify-content:center;
+align-items:center;
+}
+
+.phone{
+width:393px;
+height:852px;
+background:#fff;
+position:relative;
+overflow:hidden;
+}
+
+.top{
+width:100%;
+height:330px;
+background:#efb7c6;
+border-bottom-left-radius:30px;
+border-bottom-right-radius:30px;
+display:flex;
+justify-content:center;
+align-items:center;
+position:relative;
+}
+
+.back{
+position:absolute;
+top:20px;
+left:20px;
+color:#111;
+font-size:18px;
+text-decoration:none;
+}
+
+.cake-img{
+width:240px;
+height:240px;
+border-radius:50%;
+object-fit:cover;
+}
+
+.content{
+padding:20px;
+}
+
+.row{
+display:flex;
+justify-content:space-between;
+align-items:center;
+}
+
+.rating{
+background:#f4a8bb;
+padding:5px 12px;
+border-radius:20px;
+color:#fff;
+font-weight:bold;
+}
+
+.price{
+font-size:20px;
+font-weight:bold;
+}
+
+.title{
+font-size:24px;
+font-weight:bold;
+margin-top:15px;
+}
+
+.desc{
+font-size:13px;
+color:#666;
+line-height:20px;
+margin-top:10px;
+}
+
+.addons-title{
+margin-top:25px;
+font-size:18px;
+font-weight:bold;
+}
+
+.addons{
+display:flex;
+gap:12px;
+margin-top:15px;
+}
+
+.addon{
+position:relative;
+}
+
+.addon img{
+width:70px;
+height:70px;
+border-radius:50%;
+object-fit:cover;
+}
+
+.plus{
+width:18px;
+height:18px;
+background:#f4a8bb;
+border-radius:50%;
+color:#fff;
+display:flex;
+justify-content:center;
+align-items:center;
+font-size:12px;
+position:absolute;
+bottom:0;
+right:0;
+}
+
+.cart-btn{
+width:100%;
+height:50px;
+background:#f4a8bb;
+border:none;
+border-radius:25px;
+color:#fff;
+font-size:16px;
+font-weight:bold;
+margin-top:35px;
+cursor:pointer;
+}
+
+.bottom-nav{
+width:100%;
+height:70px;
+background:#efb7c6;
+position:absolute;
+bottom:0;
+left:0;
+display:flex;
+justify-content:space-around;
+align-items:center;
+}
+
+.bottom-nav a{
+color:#111;
+font-size:22px;
+text-decoration:none;
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="phone">
+
+<div class="top">
+
+<a href="home.html" class="back">
+<i class="fa-solid fa-arrow-left"></i>
+</a>
+
+<img class="cake-img"
+src="https://images.unsplash.com/photo-1636743715220-d8f8dd900b87?w=500">
+
+</div>
+
+<div class="content">
+
+<div class="row">
+
+<div class="rating">
+⭐ 4.7
+</div>
+
+<div class="price">
+Rp. 100.000
+</div>
+
+</div>
+
+<div class="title">
+Chocolate Brownies
+</div>
+
+<div class="desc">
+Soft and rich chocolate brownies with a fudgy texture and premium cocoa flavor. Perfect for chocolate lovers and sweet dessert moments.
+</div>
+
+<div class="addons-title">
+Add Ons
+</div>
+
+<div class="addons">
+
+<div class="addon">
+<img src="https://images.unsplash.com/photo-1488477181946-6428a0291777?q=80&w=500">
+<div class="plus">+</div>
+</div>
+
+<div class="addon">
+<img src="https://images.unsplash.com/photo-1563729784474-d77dbb933a9e?q=80&w=500">
+<div class="plus">+</div>
+</div>
+
+<div class="addon">
+<img src="https://images.unsplash.com/photo-1606313564200-e75d5e30476c?q=80&w=500">
+<div class="plus">+</div>
+</div>
+
+</div>
+
+<button class="cart-btn" onclick="addToCart()">
+Add to Cart
+</button>
+
+</div>
+
+<!-- NAVBAR -->
+
+<div class="bottom-nav">
+
+<a href="home.html">
+<i class="fa-solid fa-house"></i>
+</a>
+
+<a href="search.html">
+<i class="fa-solid fa-magnifying-glass"></i>
+</a>
+
+<a href="cart.html">
+<i class="fa-solid fa-cart-shopping"></i>
+</a>
+
+<a href="profile.html">
+<i class="fa-solid fa-user"></i>
+</a>
+
+</div>
+
+</div>
+
+<script>
+
+function addToCart(){
+
+const product = {
+
+name: "Chocolate Brownies",
+
+price: 100000,
+
+image: "https://images.unsplash.com/photo-1636743715220-d8f8dd900b87?w=500"
+
+};
+
+let cart =
+JSON.parse(localStorage.getItem("cart")) || [];
+
+cart.push(product);
+
+localStorage.setItem(
+"cart",
+JSON.stringify(cart)
+);
+
+window.location.href = "cart.html";
+
+}
+
+</script>
+
+</body>
+</html>

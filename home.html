@@ -1,0 +1,363 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Home</title>
+
+  <link rel="stylesheet"
+  href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"/>
+
+  <style>
+
+    *{
+      margin:0;
+      padding:0;
+      box-sizing:border-box;
+      font-family:Arial, sans-serif;
+    }
+
+    body{
+      background:#1e1e1e;
+      height:100vh;
+      display:flex;
+      justify-content:center;
+      align-items:center;
+    }
+
+    /* PHONE */
+    .phone{
+      width:393px;
+      height:852px;
+      background:white;
+      position:relative;
+      overflow:hidden;
+      padding:20px 20px 90px;
+    }
+
+    /* HEADER */
+    .header{
+      display:flex;
+      justify-content:space-between;
+      align-items:center;
+      margin-top:5px;
+    }
+
+    .title{
+      font-size:20px;
+      font-weight:600;
+    }
+
+    .profile{
+      width:40px;
+      height:40px;
+      border:1.5px solid black;
+      border-radius:50%;
+      display:flex;
+      justify-content:center;
+      align-items:center;
+      font-size:18px;
+    }
+
+    /* SEARCH */
+    .search-box{
+      margin-top:18px;
+      position:relative;
+    }
+
+    .search-box input{
+      width:100%;
+      height:40px;
+      border:1px solid #bbb;
+      border-radius:14px;
+      padding-left:38px;
+      outline:none;
+    }
+
+    .search-box i{
+      position:absolute;
+      left:14px;
+      top:13px;
+      color:#777;
+      font-size:13px;
+    }
+
+    /* CATEGORY */
+    .category{
+      display:flex;
+      justify-content:space-between;
+      margin-top:18px;
+      gap:8px;
+    }
+
+    .item{
+      width:78px;
+      text-align:center;
+      text-decoration:none;
+      color:black;
+    }
+
+    .item img{
+      width:68px;
+      height:68px;
+      border-radius:14px;
+      object-fit:cover;
+    }
+
+    .item p{
+      font-size:10px;
+      margin-top:6px;
+      line-height:13px;
+    }
+
+    /* SECTION TITLE */
+    .section-title{
+      margin-top:35px;
+      margin-bottom:15px;
+      font-size:18px;
+      font-weight:600;
+    }
+
+    /* PROMO */
+    .promo{
+      width:100%;
+      height:60px;
+      background:#f4a8bb;
+      border-radius:15px;
+      position:relative;
+      overflow:hidden;
+      display:flex;
+      align-items:center;
+      padding-left:18px;
+    }
+
+    .promo-text{
+      color:white;
+      font-size:16px;
+      font-weight:600;
+    }
+
+    .star{
+      position:absolute;
+      right:18px;
+      top:-2px;
+      font-size:58px;
+      color:#f8c1d0;
+    }
+
+    .free{
+      position:absolute;
+      right:33px;
+      top:20px;
+      font-size:10px;
+      font-weight:bold;
+      z-index:2;
+    }
+
+    /* POPULAR */
+    .popular{
+      display:flex;
+      gap:15px;
+      margin-top:15px;
+    }
+
+    .card{
+      width:170px;
+      text-decoration:none;
+      color:black;
+    }
+
+    .card img{
+      width:170px;
+      height:130px;
+      border-radius:18px;
+      object-fit:cover;
+    }
+
+    .price-row{
+      display:flex;
+      justify-content:space-between;
+      align-items:center;
+      margin-top:8px;
+    }
+
+    .price{
+      font-size:15px;
+      font-weight:500;
+    }
+
+    .plus{
+      font-size:20px;
+      color:#ff5c7c;
+    }
+
+    /* BOTTOM NAV */
+    .bottom-nav{
+      width:100%;
+      height:72px;
+      background:#efb7c6;
+      position:absolute;
+      bottom:0;
+      left:0;
+      display:flex;
+      justify-content:space-around;
+      align-items:center;
+    }
+
+    .bottom-nav i{
+      font-size:22px;
+      color:#111;
+    }
+
+    .bottom-nav a{
+   color:#111;
+   text-decoration:none;
+}
+
+  </style>
+</head>
+
+<body>
+
+  <div class="phone">
+
+    <!-- HEADER -->
+    <div class="header">
+
+      <div class="title">
+        Menu
+      </div>
+
+      <div class="profile">
+        <i class="fa-solid fa-user"></i>
+      </div>
+
+    </div>
+
+    <!-- SEARCH -->
+    <div class="search-box">
+
+      <i class="fa-solid fa-magnifying-glass"></i>
+
+      <input type="text" placeholder="Search">
+
+    </div>
+
+    <!-- CATEGORY -->
+    <div class="category">
+
+      <a href="detail3.html" class="item">
+        <img src="https://images.unsplash.com/photo-1636743715220-d8f8dd900b87?w=500&auto=format&fit=crop&q=60">
+        <p>Chocolate brownies</p>
+      </a>
+
+      <a href="detail4.html" class="item">
+        <img src="https://images.unsplash.com/photo-1751813992865-0ba96b015864?w=500&auto=format&fit=crop&q=60">
+        <p>Matcha cupcakes</p>
+      </a>
+
+      <a href="detail5.html" class="item">
+        <img src="https://images.unsplash.com/photo-1685957652870-d56b0e5bea52?q=80&w=870&auto=format&fit=crop">
+        <p>Red velvet cheesecake</p>
+      </a>
+
+      <a href="detail6.html" class="item">
+        <img src="https://bakingamoment.com/wp-content/uploads/2023/07/IMG_2051-ice-cream-cake-500x500.jpg">
+        <p>Ice cream cake</p>
+      </a>
+
+    </div>
+
+    <!-- PROMOTION -->
+    <div class="section-title">
+      Promotions
+    </div>
+
+    <div class="promo">
+
+      <div class="promo-text">
+        Buy 4 get 1
+      </div>
+
+      <div class="free">
+        FREE
+      </div>
+
+      <div class="star">
+        ★
+      </div>
+
+    </div>
+
+    <!-- POPULAR -->
+    <div class="section-title">
+      Popular
+    </div>
+
+    <div class="popular">
+
+      <!-- CARD 1 -->
+      <a href="detail1.html" class="card">
+
+        <img src="https://images.unsplash.com/photo-1685957652870-d56b0e5bea52?q=80&w=870&auto=format&fit=crop">
+
+        <div class="price-row">
+
+          <div class="price">
+            Rp. 150.000
+          </div>
+
+          <div class="plus">
+            ⊕
+          </div>
+
+        </div>
+
+      </a>
+
+      <!-- CARD 2 -->
+      <a href="detail2.html" class="card">
+
+        <img src="https://www.cucinabyelena.com/wp-content/uploads/2025/11/chocolate-tiramisu-23.jpg">
+
+        <div class="price-row">
+
+          <div class="price">
+            Rp. 200.000
+          </div>
+
+          <div class="plus">
+            ⊕
+          </div>
+
+        </div>
+
+      </a>
+
+    </div>
+
+    <!-- NAVBAR -->
+<div class="bottom-nav">
+
+    <a href="home.html">
+      <i class="fa-solid fa-house"></i>
+    </a>
+  
+    <a href="search.html">
+      <i class="fa-solid fa-magnifying-glass"></i>
+    </a>
+  
+    <a href="cart.html">
+      <i class="fa-solid fa-cart-shopping"></i>
+    </a>
+  
+    <a href="profile.html">
+      <i class="fa-solid fa-user"></i>
+    </a>
+  
+  </div>
+
+  </div>
+
+</body>
+</html>

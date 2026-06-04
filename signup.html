@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Sign Up</title>
+
+  <style>
+
+    *{
+      margin:0;
+      padding:0;
+      box-sizing:border-box;
+      font-family:Arial, sans-serif;
+    }
+
+    body{
+      background:#1e1e1e;
+      height:100vh;
+      display:flex;
+      justify-content:center;
+      align-items:center;
+    }
+
+    /* FRAME IPHONE */
+    .phone{
+      width:393px;
+      height:852px;
+      background:#fff;
+      padding:50px 35px;
+      overflow:hidden;
+    }
+
+    /* TITLE */
+    .title{
+      font-size:32px;
+      font-weight:500;
+      color:#222;
+      margin-top:10px;
+      margin-bottom:55px;
+    }
+
+    /* FORM */
+    .form-group{
+      margin-bottom:28px;
+    }
+
+    label{
+      display:block;
+      margin-bottom:8px;
+      font-size:13px;
+      color:#444;
+    }
+
+    input{
+      width:100%;
+      height:48px;
+      border:1px solid #777;
+      border-radius:16px;
+      padding:0 15px;
+      outline:none;
+      font-size:14px;
+    }
+
+    input:focus{
+      border-color:#f3a9bc;
+    }
+
+    /* BUTTON */
+    .signup-btn{
+      width:100%;
+      height:48px;
+      border:none;
+      border-radius:14px;
+      background:#f3a9bc;
+      color:white;
+      font-size:16px;
+      cursor:pointer;
+      margin-top:35px;
+    }
+
+    /* OR */
+    .or{
+      display:flex;
+      align-items:center;
+      justify-content:center;
+      gap:15px;
+      margin:35px 0;
+      color:#777;
+      font-size:14px;
+    }
+
+    .line{
+      width:70px;
+      height:1px;
+      background:#777;
+    }
+
+    /* LOGIN */
+    .login{
+      text-align:center;
+      font-size:12px;
+      color:#555;
+    }
+
+    .login a{
+      text-decoration:none;
+      color:#f3a9bc;
+    }
+
+  </style>
+</head>
+
+<body>
+
+  <div class="phone">
+
+    <!-- TITLE -->
+    <div class="title">
+      Sign Up
+    </div>
+
+    <!-- EMAIL -->
+    <div class="form-group">
+
+      <label>Enter your email</label>
+
+      <input type="email">
+
+    </div>
+
+    <!-- PASSWORD -->
+    <div class="form-group">
+
+      <label>Enter your password</label>
+
+      <input type="password">
+
+    </div>
+
+    <!-- CONFIRM PASSWORD -->
+    <div class="form-group">
+
+      <label>Confirm password</label>
+
+      <input type="password">
+
+    </div>
+
+    <!-- BUTTON -->
+    <button 
+      class="signup-btn"
+      onclick="window.location.href='home.html'"
+    >
+      Sign up
+    </button>
+
+    <!-- OR -->
+    <div class="or">
+
+      <div class="line"></div>
+
+      Or
+
+      <div class="line"></div>
+
+    </div>
+
+    <!-- LOGIN -->
+    <div class="login">
+      don't have an account?
+      <a href="login.html">
+        Login
+      </a>
+    </div>
+
+  </div>
+
+</body>
+</html>
